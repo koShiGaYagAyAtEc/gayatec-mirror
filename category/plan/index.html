@@ -10,10 +10,28 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
 a{color:inherit}
-header.site{border-bottom:3px solid var(--accent);padding:14px 16px 10px;text-align:center}
-header.site .logo{font-size:26px;font-weight:800;letter-spacing:.02em}
-header.site .logo a{text-decoration:none}
-header.site .tag{color:var(--muted);font-size:12px;margin-top:2px}
+header.site{background-color:#878787;background-size:cover;background-position:center 30%;padding:30px 16px 34px;text-align:center}
+header.site .logo-img{height:clamp(58px,11vw,100px);width:auto;max-width:88vw;filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
+.pager{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;margin:28px 0 4px}
+.pager a,.pager span{padding:6px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:13px;background:#fff}
+.pager a:hover{background:#eee}
+.pager .current{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+.pager .dots{border:none;background:none;padding:6px 2px;color:var(--muted)}
+.ad-slot{border:1px solid #f0d48a;background:#fff8e1;border-radius:10px;padding:12px 14px;margin:0 auto 16px}
+.ad-slot .ad-label{font-size:11px;color:#a07d10;letter-spacing:.12em;margin-bottom:4px}
+.ad-slot .ad-title{font-weight:700;font-size:15px}
+.ad-slot ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+.ad-slot.ad-card{grid-column:1/-1;margin:0}
+.ranking{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:20px;background:var(--soft)}
+.ranking h2{font-size:17px;margin:2px 0 8px;border-left:5px solid var(--accent);padding-left:10px}
+.ranking ol{list-style:none;margin:0;padding:0}
+.ranking li{display:flex;gap:10px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+.ranking li:first-of-type{border-top:none}
+.ranking .no{font-weight:800;color:var(--accent);font-size:18px;min-width:26px;text-align:center}
+.ranking img{width:84px;height:56px;object-fit:cover;border-radius:6px;background:#eee;flex:none}
+.ranking .ttl{font-size:14px;line-height:1.5}
+.ranking .pv{color:var(--muted);font-size:11px;white-space:nowrap;margin-left:auto}
+.ranking .rank-note{color:var(--muted);font-size:11px;margin:8px 0 0}
 .mirror-note{background:#fff8e1;border-bottom:1px solid #f0d48a;color:#6d5b13;font-size:12px;text-align:center;padding:6px 10px}
 nav.tabs{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;border-bottom:1px solid var(--line);padding:8px 6px;background:var(--soft)}
 nav.tabs a{text-decoration:none;font-size:13px;padding:4px 10px;border-radius:999px}
@@ -46,44 +64,28 @@ footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:12px;t
 </style>
 </head>
 <body>
-<header class="site">
-  <div class="logo"><a href="../../index.html">越谷雑談がやてっく</a></div>
-  <div class="tag">越谷市のローカルニュースをお届けします！</div>
+<header class="site" style="background-image:url('../../assets/header-bg.png')">
+  <a href="../../index.html"><img class="logo-img" src="../../assets/logo.webp" alt="越谷雑談がやてっく"></a>
 </header>
 <div class="mirror-note">これは越谷雑談がやてっくの緊急用ミラーサイトです。本体：<a href="https://koshigaya.gayatec.jp/">https://koshigaya.gayatec.jp/</a></div>
-<nav class="tabs"><a href="../../index.html">最新記事</a><a href="../../category/event/index.html">イベント</a><a href="../../category/alert/index.html">お知らせ</a><a href="../../category/crowd/index.html">がやクラ</a><a href="../../category/gourmet-gayatec/index.html">がやグルメ</a><a href="../../category/topic/index.html">がやてっくイン</a><a href="../../category/plan/index.html" class="active">がや企画</a><a href="../../category/quiz/index.html">クイズ</a><a href="../../category/gourmet/index.html">グルメ</a><a href="../../category/chirashi/index.html">チラシ</a><a href="../../category/news/index.html">ニュース</a><a href="../../category/photo/index.html">フォト</a><a href="../../category/matome/index.html">まとめ</a><a href="../../category/gourmet-lonely/index.html">孤独なグルメ</a><a href="../../category/advertising/index.html">広告</a><a href="../../category/recruit/index.html">求人</a><a href="../../category/management/index.html">管理人</a><a href="../../category/closing/index.html">閉店</a><a href="../../category/opening/index.html">開店</a></nav>
+<nav class="tabs"><a href="../../index.html">最新記事</a><a href="../../category/event/index.html">イベント</a><a href="../../category/topic/index.html">がやてっくイン</a><a href="../../category/plan/index.html" class="active">がや企画</a><a href="../../category/gourmet/index.html">グルメ</a><a href="../../category/chirashi/index.html">チラシ</a><a href="../../category/news/index.html">ニュース</a><a href="../../category/matome/index.html">まとめ</a><a href="../../category/advertising/index.html">広告</a><a href="../../category/recruit/index.html">求人</a><a href="../../category/closing/index.html">閉店</a><a href="../../category/opening/index.html">開店</a></nav>
 <main>
-<div class="updated">ミラー更新: 2026-12-23 05:58</div>
+<div class="ad-slot"><div class="ad-label">ご案内</div><div class="ad-title">越谷雑談がやてっくのリンクまとめ</div><ul><li><a href="https://lit.link/gayatec" target="_blank" rel="noopener">がやてっくのサービス一覧（リットリンク）</a></li><li><a href="https://gayatec.substack.com/" target="_blank" rel="noopener">無料メルマガ「がやてっく通信」の登録はこちら</a></li><li><a href="https://gayatec-ad.pages.dev/#/poster" target="_blank" rel="noopener">がやてっくポスター無料ダウンロード</a></li></ul></div>
+<div class="updated">ミラー更新: 2026-12-23 07:19</div>
 <h1 class="page">がや企画</h1>
-<div class="cards"><div class="card"><a href="../../plan/161344-20261223/index.html"><img src="../../assets/img/3d2412d6518a4311.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-12-23</div><h2>【エピソード16】素敵な越谷ライフ～復旧しました！でも、サーバーはまだ不安定です～</h2></div></a></div>
-<div class="card"><a href="../../plan/160973-20261219/index.html"><img src="../../assets/img/484953e4d54ace72.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-12-19</div><h2>越谷雑談がやてっくが無事に復旧しました！でもピンチです！</h2></div></a></div>
-<div class="card"><a href="../../plan/160790-20261216/index.html"><img src="../../assets/img/5761f2d35bd6990b.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-12-16</div><h2>【番外編】素敵な越谷ライフ？～越谷雑談がやてっく、止まる～</h2></div></a></div>
-<div class="card"><a href="../../plan/160345-20261209/index.html"><img src="../../assets/img/adb93fbf17b2b3fd.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-12-09</div><h2>【エピソード14】素敵な越谷ライフ～水辺の市にポスターを見に行ったら、ステージにあげられた件(笑)～</h2></div></a></div>
-<div class="card"><a href="../../plan/159727-20261202/index.html"><img src="../../assets/img/164deb586a9abe22.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-12-02</div><h2>【エピソード13】素敵な越谷ライフ～タンク☆ポップのニューアルバム「おかめ」に参加させていただきました！～</h2></div></a></div>
-<div class="card"><a href="../../plan/157959-20261201/index.html"><img src="../../assets/img/4683686b1fcb8475.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-12-01</div><h2>【年末年始限定！】がやてっくの「年末ご縁ポスター」を無料でお届けします【がやてっくからのお知らせ】</h2></div></a></div>
-<div class="card"><a href="../../plan/159163-20261125/index.html"><img src="../../assets/img/164deb586a9abe22.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-11-25</div><h2>【エピソード12】素敵な越谷ライフ～がやてっくを始めた理由～</h2></div></a></div>
-<div class="card"><a href="../../plan/158556-20261118/index.html"><img src="../../assets/img/164deb586a9abe22.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-11-18</div><h2>【エピソード11】素敵な越谷ライフ～年末恒例！がやてっくアワード！～</h2></div></a></div>
-<div class="card"><a href="../../plan/157892-20261111/index.html"><img src="../../assets/img/164deb586a9abe22.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-11-11</div><h2>【エピソード10】素敵な越谷ライフ～越谷雑談がやてっくのグルメマップ！～</h2></div></a></div>
-<div class="card"><a href="../../plan/157323-20261104/index.html"><img src="../../assets/img/164deb586a9abe22.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-11-04</div><h2>【エピソード09】素敵な越谷ライフ～私の油そば！～</h2></div></a></div>
-<div class="card"><a href="../../plan/156717-20261028/index.html"><img src="../../assets/img/164deb586a9abe22.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-10-28</div><h2>【エピソード08】素敵な越谷ライフ～管理人のとある1日～</h2></div></a></div>
-<div class="card"><a href="../../plan/156121-20261021/index.html"><img src="../../assets/img/164deb586a9abe22.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-10-21</div><h2>【エピソード07】素敵な越谷ライフ～伝統のもつ煮を守るための挑戦/拡散してほしい～</h2></div></a></div>
-<div class="card"><a href="../../plan/155526-20261014/index.html"><img src="../../assets/img/4e88056c54ad60f9.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-10-14</div><h2>【エピソード06】素敵な越谷ライフ～漫画「レベルE」を読みました！～</h2></div></a></div>
-<div class="card"><a href="../../plan/154909-20261007/index.html"><img src="../../assets/img/6f113a45aef9d60d.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-10-07</div><h2>【エピソード05】素敵な越谷ライフ～武蔵野うどんのつけ汁を出汁で割りたい！～</h2></div></a></div>
-<div class="card"><a href="../../plan/154252-20260930/index.html"><img src="../../assets/img/09a4a7e855c7b6ce.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-09-30</div><h2>【エピソード04】素敵な越谷ライフ～越谷から世界へ！3人制バスケットボールクラブの挑戦～</h2></div></a></div>
-<div class="card"><a href="../../plan/153578-20260923/index.html"><img src="../../assets/img/0eb422a7cb733810.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-09-23</div><h2>【エピソード03】素敵な越谷ライフ～越谷ラーメン3選～</h2></div></a></div>
-<div class="card"><a href="../../plan/152957-20260916/index.html"><img src="../../assets/img/51fae0293c3e8a82.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-09-16</div><h2>【エピソード02】素敵な越谷ライフ～南越谷ゴールデン街～</h2></div></a></div>
-<div class="card"><a href="../../plan/152251-20260909/index.html"><img src="../../assets/img/81efba213cbd5c19.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-09-09</div><h2>【エピソード01】素敵な越谷ライフ～がやてっくを自分で紹介してみた！～</h2></div></a></div>
-<div class="card"><a href="../../plan/150896-20260826/index.html"><img src="../../assets/img/22002ad21afd4851.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-08-26</div><h2>【復刻その⒋】こしがや百景-怪-～野島・小曽川～</h2></div></a></div>
-<div class="card"><a href="../../plan/146942-20260819/index.html"><img src="../../assets/img/2aead9609286193c.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-08-19</div><h2>【復刻その⒊】こしがや百景-怪-～越谷市斎場、ふたたび～</h2></div></a></div>
-<div class="card"><a href="../../plan/146608-20260812/index.html"><img src="../../assets/img/fb3e4e0e13ccf6df.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-08-12</div><h2>【復刻その⒉】こしがや百景-怪-～別世界、夜の越谷梅林公園～</h2></div></a></div>
-<div class="card"><a href="../../plan/146380-20260807/index.html"><img src="../../assets/img/199736ee9f95ea90.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-08-07</div><h2>【8月10日はWAKKO元年！】ロックバンド：WAKKO no INUMANIから紹介とお知らせ！【がや企画】</h2></div></a></div>
-<div class="card"><a href="../../plan/146280-20260805/index.html"><img src="../../assets/img/3d5dd02fad760893.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-08-05</div><h2>【復刻その⒈】こしがや百景-怪-～夜の御殿町中央公園～</h2></div></a></div>
-<div class="card"><a href="../../plan/145979-20260729/index.html"><img src="../../assets/img/2de7ead4d4ec6eb6.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-07-29</div><h2>【#9～#13】越谷アーバンスタイルまとめ・編集後記Ⅲ</h2></div></a></div>
-<div class="card"><a href="../../plan/145579-20260722/index.html"><img src="../../assets/img/1d4a273d1a994c4e.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-07-22</div><h2>【#5～#8】越谷アーバンスタイルまとめ・編集後記Ⅱ</h2></div></a></div>
-<div class="card"><a href="../../plan/145261-20260715/index.html"><img src="../../assets/img/4ee1914631ad5627.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-07-15</div><h2>【#1～#4】越谷アーバンスタイルまとめと編集後記Ⅰ</h2></div></a></div>
-<div class="card"><a href="../../plan/144936-20260708/index.html"><img src="../../assets/img/cb9cab2b60734051.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-07-08</div><h2>【最終回】越谷アーバンスタイル#13～a.myu &amp; village～</h2></div></a></div>
-<div class="card"><a href="../../plan/144280-20260701/index.html"><img src="../../assets/img/a191e25a7c8eca66.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-07-01</div><h2>【階段を創造する】越谷アーバンスタイル#12～Urban House Shinkoshigaya～</h2></div></a></div>
-<div class="card"><a href="../../plan/143522-20260624/index.html"><img src="../../assets/img/e3b5b96ee3481665.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-06-24</div><h2>【歴史と伝統は紡がれていく】越谷アーバンスタイル#11～大谷石の倉庫のその後～</h2></div></a></div></div>
+<div class="cards"><div class="card"><a href="../../plan/161344-20261223/index.html"><img src="../../assets/img/8de01361e74d9aec.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-12-23</div><h2>【エピソード16】素敵な越谷ライフ～復旧しました！でも、サーバーはまだ不安定です～</h2></div></a></div>
+<div class="card"><a href="../../plan/160973-20261219/index.html"><img src="../../assets/img/a00efecc180cd13b.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-12-19</div><h2>越谷雑談がやてっくが無事に復旧しました！でもピンチです！</h2></div></a></div>
+<div class="card"><a href="../../plan/160790-20261216/index.html"><img src="../../assets/img/8285590459129f50.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-12-16</div><h2>【番外編】素敵な越谷ライフ？～越谷雑談がやてっく、止まる～</h2></div></a></div>
+<div class="card"><a href="../../plan/160345-20261209/index.html"><img src="../../assets/img/613d4be225dffc1d.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-12-09</div><h2>【エピソード14】素敵な越谷ライフ～水辺の市にポスターを見に行ったら、ステージにあげられた件(笑)～</h2></div></a></div>
+<div class="card"><a href="../../plan/159727-20261202/index.html"><img src="../../assets/img/78a82d78b87c1a41.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-12-02</div><h2>【エピソード13】素敵な越谷ライフ～タンク☆ポップのニューアルバム「おかめ」に参加させていただきました！～</h2></div></a></div>
+<div class="card"><a href="../../plan/157959-20261201/index.html"><img src="../../assets/img/9f7a6864d6199f28.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-12-01</div><h2>【年末年始限定！】がやてっくの「年末ご縁ポスター」を無料でお届けします【がやてっくからのお知らせ】</h2></div></a></div>
+<div class="ad-slot ad-card"><div class="ad-label">ご案内</div><div class="ad-title">越谷雑談がやてっくのリンクまとめ</div><ul><li><a href="https://lit.link/gayatec" target="_blank" rel="noopener">がやてっくのサービス一覧（リットリンク）</a></li><li><a href="https://gayatec.substack.com/" target="_blank" rel="noopener">無料メルマガ「がやてっく通信」の登録はこちら</a></li><li><a href="https://gayatec-ad.pages.dev/#/poster" target="_blank" rel="noopener">がやてっくポスター無料ダウンロード</a></li></ul></div>
+<div class="card"><a href="../../plan/159163-20261125/index.html"><img src="../../assets/img/c16d262c8769faef.png" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-11-25</div><h2>【エピソード12】素敵な越谷ライフ～がやてっくを始めた理由～</h2></div></a></div>
+<div class="card"><a href="../../plan/158556-20261118/index.html"><img src="../../assets/img/e45052427281aa50.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-11-18</div><h2>【エピソード11】素敵な越谷ライフ～年末恒例！がやてっくアワード！～</h2></div></a></div>
+<div class="card"><a href="../../plan/157892-20261111/index.html"><img src="../../assets/img/0ff87a88c758841c.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-11-11</div><h2>【エピソード10】素敵な越谷ライフ～越谷雑談がやてっくのグルメマップ！～</h2></div></a></div>
+<div class="card"><a href="../../plan/157323-20261104/index.html"><img src="../../assets/img/d0696d7bb575c6de.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-11-04</div><h2>【エピソード09】素敵な越谷ライフ～私の油そば！～</h2></div></a></div>
+<div class="card"><a href="../../plan/156717-20261028/index.html"><img src="../../assets/img/38a08ef6741959a9.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-10-28</div><h2>【エピソード08】素敵な越谷ライフ～管理人のとある1日～</h2></div></a></div>
+<div class="card"><a href="../../plan/156121-20261021/index.html"><img src="../../assets/img/05695c0b7be4ee64.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">がや企画</span>2026-10-21</div><h2>【エピソード07】素敵な越谷ライフ～伝統のもつ煮を守るための挑戦/拡散してほしい～</h2></div></a></div></div><nav class="pager"><span class="current">1</span><a href="page/2/index.html">2</a><a href="page/3/index.html">3</a><a href="page/2/index.html">次へ →</a></nav>
 </main>
 <footer class="site">越谷雑談がやてっく ミラーサイト（記録・緊急用）／ 運営：越谷雑談がやてっく管理人</footer>
 </body>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>グルメ | 越谷雑談がやてっく（ミラー）</title>
+<style>
+:root{--accent:#e60012;--ink:#222;--muted:#777;--line:#e5e5e5;--bg:#fff;--soft:#f7f7f7}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
+a{color:inherit}
+header.site{background-color:#878787;background-size:cover;background-position:center 30%;padding:30px 16px 34px;text-align:center}
+header.site .logo-img{height:clamp(58px,11vw,100px);width:auto;max-width:88vw;filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
+.pager{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;margin:28px 0 4px}
+.pager a,.pager span{padding:6px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:13px;background:#fff}
+.pager a:hover{background:#eee}
+.pager .current{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+.pager .dots{border:none;background:none;padding:6px 2px;color:var(--muted)}
+.ad-slot{border:1px solid #f0d48a;background:#fff8e1;border-radius:10px;padding:12px 14px;margin:0 auto 16px}
+.ad-slot .ad-label{font-size:11px;color:#a07d10;letter-spacing:.12em;margin-bottom:4px}
+.ad-slot .ad-title{font-weight:700;font-size:15px}
+.ad-slot ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+.ad-slot.ad-card{grid-column:1/-1;margin:0}
+.ranking{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:20px;background:var(--soft)}
+.ranking h2{font-size:17px;margin:2px 0 8px;border-left:5px solid var(--accent);padding-left:10px}
+.ranking ol{list-style:none;margin:0;padding:0}
+.ranking li{display:flex;gap:10px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+.ranking li:first-of-type{border-top:none}
+.ranking .no{font-weight:800;color:var(--accent);font-size:18px;min-width:26px;text-align:center}
+.ranking img{width:84px;height:56px;object-fit:cover;border-radius:6px;background:#eee;flex:none}
+.ranking .ttl{font-size:14px;line-height:1.5}
+.ranking .pv{color:var(--muted);font-size:11px;white-space:nowrap;margin-left:auto}
+.ranking .rank-note{color:var(--muted);font-size:11px;margin:8px 0 0}
+.mirror-note{background:#fff8e1;border-bottom:1px solid #f0d48a;color:#6d5b13;font-size:12px;text-align:center;padding:6px 10px}
+nav.tabs{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;border-bottom:1px solid var(--line);padding:8px 6px;background:var(--soft)}
+nav.tabs a{text-decoration:none;font-size:13px;padding:4px 10px;border-radius:999px}
+nav.tabs a:hover{background:#eee}
+nav.tabs a.active{background:var(--accent);color:#fff}
+main{max-width:960px;margin:0 auto;padding:18px 14px 40px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.card a{text-decoration:none;display:block}
+.card img{width:100%;height:170px;object-fit:cover;display:block;background:#eee}
+.card .noimg{height:170px;background:#eee;display:flex;align-items:center;justify-content:center;color:#aaa;font-size:13px}
+.card .body{padding:10px 12px 12px}
+.card .meta{font-size:11px;color:var(--muted)}
+.card .cat{display:inline-block;background:var(--accent);color:#fff;border-radius:3px;padding:0 6px;margin-right:6px;font-size:11px}
+.card h2{font-size:15px;margin:6px 0 0;line-height:1.5}
+h1.page{font-size:20px;border-left:5px solid var(--accent);padding-left:10px;margin:4px 0 18px}
+article.post h1{font-size:24px;line-height:1.45;margin:6px 0 8px}
+article.post .meta{color:var(--muted);font-size:13px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}
+article.post .meta .cat{background:var(--accent);color:#fff;border-radius:3px;padding:1px 8px;margin-right:8px;font-size:12px}
+article.post .hero{width:100%;height:auto;border-radius:8px;margin-bottom:18px}
+article.post .body{font-size:16px;overflow-wrap:break-word}
+article.post .body img{max-width:100%;height:auto;display:block;margin:12px auto}
+article.post .body a{overflow-wrap:anywhere}
+article.post .body iframe{max-width:100%}
+article.post .body figure{margin:12px 0}
+article.post .body table{max-width:100%;overflow-x:auto;display:block}
+.backlink{margin-top:28px;font-size:14px}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:12px;text-align:center;padding:18px 10px 26px}
+.updated{color:var(--muted);font-size:12px;text-align:right;margin-bottom:10px}
+</style>
+</head>
+<body>
+<header class="site" style="background-image:url('../../../../assets/header-bg.png')">
+  <a href="../../../../index.html"><img class="logo-img" src="../../../../assets/logo.webp" alt="越谷雑談がやてっく"></a>
+</header>
+<div class="mirror-note">これは越谷雑談がやてっくの緊急用ミラーサイトです。本体：<a href="https://koshigaya.gayatec.jp/">https://koshigaya.gayatec.jp/</a></div>
+<nav class="tabs"><a href="../../../../index.html">最新記事</a><a href="../../../../category/event/index.html">イベント</a><a href="../../../../category/topic/index.html">がやてっくイン</a><a href="../../../../category/plan/index.html">がや企画</a><a href="../../../../category/gourmet/index.html" class="active">グルメ</a><a href="../../../../category/chirashi/index.html">チラシ</a><a href="../../../../category/news/index.html">ニュース</a><a href="../../../../category/matome/index.html">まとめ</a><a href="../../../../category/advertising/index.html">広告</a><a href="../../../../category/recruit/index.html">求人</a><a href="../../../../category/closing/index.html">閉店</a><a href="../../../../category/opening/index.html">開店</a></nav>
+<main>
+<div class="ad-slot"><div class="ad-label">ご案内</div><div class="ad-title">越谷雑談がやてっくのリンクまとめ</div><ul><li><a href="https://lit.link/gayatec" target="_blank" rel="noopener">がやてっくのサービス一覧（リットリンク）</a></li><li><a href="https://gayatec.substack.com/" target="_blank" rel="noopener">無料メルマガ「がやてっく通信」の登録はこちら</a></li><li><a href="https://gayatec-ad.pages.dev/#/poster" target="_blank" rel="noopener">がやてっくポスター無料ダウンロード</a></li></ul></div>
+<div class="updated">ミラー更新: 2026-12-23 07:19</div>
+<h1 class="page">グルメ</h1>
+<div class="cards"><div class="card"><a href="../../../../gourmet/154875-20261009/index.html"><img src="../../../../assets/img/da07b3d930b2ae1b.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">グルメ</span>2026-10-09</div><h2>【越谷市場で旅行気分！】流通団地の「ステーキ＆グリルマーベリックス越谷市場店」でグリルハンバーグ＆チキンセットを食べてきました【がやてっくグルメ】</h2></div></a></div>
+<div class="card"><a href="../../../../gourmet/154642-20261005/index.html"><img src="../../../../assets/img/7a78addfaba7b876.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">グルメ</span>2026-10-05</div><h2>【豚の甘みがスープに溶け出す期間限定メニュ！】小曽川の「ジャンクガレッジしらこばと公園前店」でニンニク豚しゃぶラーメンを食べてきました【がやてっくグルメ】</h2></div></a></div>
+<div class="card"><a href="../../../../gourmet/154324-20261002/index.html"><img src="../../../../assets/img/1db76176b0251bd5.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">グルメ</span>2026-10-02</div><h2>【創業50周年！】増林2丁目の「フライングガーデン越谷総合公園前店」でステーキコンビを食べてきました【がやてっくグルメ】</h2></div></a></div>
+<div class="card"><a href="../../../../gourmet/153906-20260928/index.html"><img src="../../../../assets/img/fb8eab9309c920c8.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">グルメ</span>2026-09-28</div><h2>【期間限定！トロ〜り卵黄がやみつきに！】宮前1丁目の「らあめん花月嵐東越谷店」で嵐げんこつらあめんスタミナ月見を食べてきました【がやてっくグルメ】</h2></div></a></div>
+<div class="card"><a href="../../../../gourmet/153629-20260925/index.html"><img src="../../../../assets/img/ae2b3f06cf91ca10.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">グルメ</span>2026-09-25</div><h2>【9月28日で閉店・・】下間久里の「四季彩堂かや」で幸せいっぱいパンケーキを食べてきました【がやてっくグルメ】</h2></div></a></div>
+<div class="card"><a href="../../../../gourmet/153338-20260921/index.html"><img src="../../../../assets/img/57b89c15725eae86.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">グルメ</span>2026-09-21</div><h2>【リーズナブルでお腹いっぱい！】蒲生西町の「ゆで太郎 もつ次郎 越谷蒲生店」で温そばミニかつ丼セットを食べてきました！【がやてっくグルメ】</h2></div></a></div>
+<div class="ad-slot ad-card"><div class="ad-label">ご案内</div><div class="ad-title">越谷雑談がやてっくのリンクまとめ</div><ul><li><a href="https://lit.link/gayatec" target="_blank" rel="noopener">がやてっくのサービス一覧（リットリンク）</a></li><li><a href="https://gayatec.substack.com/" target="_blank" rel="noopener">無料メルマガ「がやてっく通信」の登録はこちら</a></li><li><a href="https://gayatec-ad.pages.dev/#/poster" target="_blank" rel="noopener">がやてっくポスター無料ダウンロード</a></li></ul></div>
+<div class="card"><a href="../../../../gourmet/153227-20260919/index.html"><img src="../../../../assets/img/966e726e52832dad.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">グルメ</span>2026-09-19</div><h2>【9月】今食べたい！越谷の飲食店まとめ【がやてっくグル巡り】</h2></div></a></div>
+<div class="card"><a href="../../../../gourmet/153016-20260918/index.html"><img src="../../../../assets/img/e8905ab18754d0ac.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">グルメ</span>2026-09-18</div><h2>【期間限定！秋のお月見ハンバーグ！】七左町の「びっくりドンキー越谷店」でベーコンエッグベネバーグディッシュを食べてきました【がやてっくグルメ】</h2></div></a></div>
+<div class="card"><a href="../../../../gourmet/152667-20260914/index.html"><img src="../../../../assets/img/9f3aca5b12343b1b.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">グルメ</span>2026-09-14</div><h2>【つけ汁の、魚介の風味がたまりません！】越谷市南越谷の「麺屋 音 南越谷店」でチャーシュー濃厚魚介つけ麺を食べてきました【がやてっくグルメ】</h2></div></a></div>
+<div class="card"><a href="../../../../gourmet/152379-20260911/index.html"><img src="../../../../assets/img/f8dbcc251d0c96d2.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">グルメ</span>2026-09-11</div><h2>【北越谷でリゾート気分！】北越谷4丁目の「cafe&amp;bar Hitiwa」で豚ロースたつたあげランチを食べてきました【がやてっくグルメ】</h2></div></a></div>
+<div class="card"><a href="../../../../gourmet/151983-20260907/index.html"><img src="../../../../assets/img/864ac643dba6760a.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">グルメ</span>2026-09-07</div><h2>【澄んだスープと上品な塩味！】新越谷の「中華そば葵 新越谷ヴァリエ店」で特製塩そばを食べてきました【がやてっくグルメ】</h2></div></a></div>
+<div class="card"><a href="../../../../gourmet/151696-20260904/index.html"><img src="../../../../assets/img/1b15bcd0fd79bddf.jpg" alt="" loading="lazy"><div class="body"><div class="meta"><span class="cat">グルメ</span>2026-09-04</div><h2>【小麦の香りと歯ごたえを楽しむ！】弥十郎の「久兵衛屋 越谷弥十郎店」で肉つけ汁うどんを食べてきました【がやてっくグルメ】</h2></div></a></div></div><nav class="pager"><a href="../2/index.html">← 前へ</a><a href="../../index.html">1</a><a href="../2/index.html">2</a><span class="current">3</span><a href="../4/index.html">4</a><a href="../5/index.html">5</a><a href="../4/index.html">次へ →</a></nav>
+</main>
+<footer class="site">越谷雑談がやてっく ミラーサイト（記録・緊急用）／ 運営：越谷雑談がやてっく管理人</footer>
+</body>
+</html>

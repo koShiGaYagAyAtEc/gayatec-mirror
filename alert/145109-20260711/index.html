@@ -10,10 +10,28 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
 a{color:inherit}
-header.site{border-bottom:3px solid var(--accent);padding:14px 16px 10px;text-align:center}
-header.site .logo{font-size:26px;font-weight:800;letter-spacing:.02em}
-header.site .logo a{text-decoration:none}
-header.site .tag{color:var(--muted);font-size:12px;margin-top:2px}
+header.site{background-color:#878787;background-size:cover;background-position:center 30%;padding:30px 16px 34px;text-align:center}
+header.site .logo-img{height:clamp(58px,11vw,100px);width:auto;max-width:88vw;filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
+.pager{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;margin:28px 0 4px}
+.pager a,.pager span{padding:6px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:13px;background:#fff}
+.pager a:hover{background:#eee}
+.pager .current{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+.pager .dots{border:none;background:none;padding:6px 2px;color:var(--muted)}
+.ad-slot{border:1px solid #f0d48a;background:#fff8e1;border-radius:10px;padding:12px 14px;margin:0 auto 16px}
+.ad-slot .ad-label{font-size:11px;color:#a07d10;letter-spacing:.12em;margin-bottom:4px}
+.ad-slot .ad-title{font-weight:700;font-size:15px}
+.ad-slot ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+.ad-slot.ad-card{grid-column:1/-1;margin:0}
+.ranking{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:20px;background:var(--soft)}
+.ranking h2{font-size:17px;margin:2px 0 8px;border-left:5px solid var(--accent);padding-left:10px}
+.ranking ol{list-style:none;margin:0;padding:0}
+.ranking li{display:flex;gap:10px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+.ranking li:first-of-type{border-top:none}
+.ranking .no{font-weight:800;color:var(--accent);font-size:18px;min-width:26px;text-align:center}
+.ranking img{width:84px;height:56px;object-fit:cover;border-radius:6px;background:#eee;flex:none}
+.ranking .ttl{font-size:14px;line-height:1.5}
+.ranking .pv{color:var(--muted);font-size:11px;white-space:nowrap;margin-left:auto}
+.ranking .rank-note{color:var(--muted);font-size:11px;margin:8px 0 0}
 .mirror-note{background:#fff8e1;border-bottom:1px solid #f0d48a;color:#6d5b13;font-size:12px;text-align:center;padding:6px 10px}
 nav.tabs{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;border-bottom:1px solid var(--line);padding:8px 6px;background:var(--soft)}
 nav.tabs a{text-decoration:none;font-size:13px;padding:4px 10px;border-radius:999px}
@@ -46,14 +64,14 @@ footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:12px;t
 </style>
 </head>
 <body>
-<header class="site">
-  <div class="logo"><a href="../../index.html">越谷雑談がやてっく</a></div>
-  <div class="tag">越谷市のローカルニュースをお届けします！</div>
+<header class="site" style="background-image:url('../../assets/header-bg.png')">
+  <a href="../../index.html"><img class="logo-img" src="../../assets/logo.webp" alt="越谷雑談がやてっく"></a>
 </header>
 <div class="mirror-note">これは越谷雑談がやてっくの緊急用ミラーサイトです。本体：<a href="https://koshigaya.gayatec.jp/">https://koshigaya.gayatec.jp/</a></div>
-<nav class="tabs"><a href="../../index.html">最新記事</a><a href="../../category/event/index.html">イベント</a><a href="../../category/alert/index.html">お知らせ</a><a href="../../category/crowd/index.html">がやクラ</a><a href="../../category/gourmet-gayatec/index.html">がやグルメ</a><a href="../../category/topic/index.html">がやてっくイン</a><a href="../../category/plan/index.html">がや企画</a><a href="../../category/quiz/index.html">クイズ</a><a href="../../category/gourmet/index.html">グルメ</a><a href="../../category/chirashi/index.html">チラシ</a><a href="../../category/news/index.html">ニュース</a><a href="../../category/photo/index.html">フォト</a><a href="../../category/matome/index.html">まとめ</a><a href="../../category/gourmet-lonely/index.html">孤独なグルメ</a><a href="../../category/advertising/index.html">広告</a><a href="../../category/recruit/index.html">求人</a><a href="../../category/management/index.html">管理人</a><a href="../../category/closing/index.html">閉店</a><a href="../../category/opening/index.html">開店</a></nav>
+<nav class="tabs"><a href="../../index.html">最新記事</a><a href="../../category/event/index.html">イベント</a><a href="../../category/topic/index.html">がやてっくイン</a><a href="../../category/plan/index.html">がや企画</a><a href="../../category/gourmet/index.html">グルメ</a><a href="../../category/chirashi/index.html">チラシ</a><a href="../../category/news/index.html">ニュース</a><a href="../../category/matome/index.html">まとめ</a><a href="../../category/advertising/index.html">広告</a><a href="../../category/recruit/index.html">求人</a><a href="../../category/closing/index.html">閉店</a><a href="../../category/opening/index.html">開店</a></nav>
 <main>
-<div class="updated">ミラー更新: 2026-12-23 05:58</div>
+<div class="ad-slot"><div class="ad-label">ご案内</div><div class="ad-title">越谷雑談がやてっくのリンクまとめ</div><ul><li><a href="https://lit.link/gayatec" target="_blank" rel="noopener">がやてっくのサービス一覧（リットリンク）</a></li><li><a href="https://gayatec.substack.com/" target="_blank" rel="noopener">無料メルマガ「がやてっく通信」の登録はこちら</a></li><li><a href="https://gayatec-ad.pages.dev/#/poster" target="_blank" rel="noopener">がやてっくポスター無料ダウンロード</a></li></ul></div>
+<div class="updated">ミラー更新: 2026-12-23 07:19</div>
 <article class="post">
 <div class="meta"><span class="cat">お知らせ</span>2026-07-11</div>
 <h1>「レイクタウンスポーツ講座（キックボクシングエクササイズ）」参加者募集</h1>
@@ -80,6 +98,7 @@ footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:12px;t
 電話048-963-9284</p>
 <p>このメールは≪イベント・講座≫を受信設定している方へお送りしています</p></div>
 </div>
+<div class="ad-slot"><div class="ad-label">ご案内</div><div class="ad-title">越谷雑談がやてっくのリンクまとめ</div><ul><li><a href="https://lit.link/gayatec" target="_blank" rel="noopener">がやてっくのサービス一覧（リットリンク）</a></li><li><a href="https://gayatec.substack.com/" target="_blank" rel="noopener">無料メルマガ「がやてっく通信」の登録はこちら</a></li><li><a href="https://gayatec-ad.pages.dev/#/poster" target="_blank" rel="noopener">がやてっくポスター無料ダウンロード</a></li></ul></div>
 <div class="backlink"><a href="../../index.html">← 最新記事一覧へ</a></div>
 </article>
 </main>
